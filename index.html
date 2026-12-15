@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selvática — Eau de Parfum</title>
+<meta name="description" content="Selvática, eau de parfum verde y amaderado con hoja de higuera, orquídea nocturna y musgo húmedo. Formatos de 30, 50 y 100 ml.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8f4;--alt:#eaf0e6;--card:#fff;--ink:#1f2b22;--soft:#5d6b60;--green:#2f4a35;--line:#d6dfd2;--gold:#a8873f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Open Sans",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:32px;text-align:center}
+h3{font-size:21px}
+img{max-width:100%;display:block}
+a{color:var(--green)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:60px 0}
+.center{text-align:center}
+.sub{color:var(--soft);text-align:center;max-width:36em;margin:0 auto 32px}
+
+/* cabecera */
+header{background:var(--green);color:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:12px}
+.brand{color:#fff;text-decoration:none;font-family:Lora,Georgia,serif;font-size:22px;font-weight:700;letter-spacing:.04em}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:#fff;text-decoration:none;padding:10px 12px;border-radius:4px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.15)}
+nav a.buy{background:var(--gold);font-weight:600}
+
+/* portada */
+.hero{background:var(--alt);padding:50px 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,52px)}
+.hero .tag{font-size:19px;color:var(--green);font-weight:600;margin:0 0 12px}
+.hero p{color:var(--soft);font-size:17px;max-width:32em}
+.hero img{width:100%;max-width:440px;justify-self:center;border-radius:8px;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:12px 22px;border-radius:4px;text-decoration:none;font-weight:600;min-height:44px;border:0;font:600 16px "Open Sans",Arial,sans-serif;cursor:pointer}
+.btn.main{background:var(--green);color:#fff}
+.btn.sec{border:2px solid var(--green);color:var(--green);background:none}
+.btn:hover{opacity:.9}
+.btn:focus-visible,nav a:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* sobre */
+.quote{max-width:760px;margin:0 auto;text-align:center;font-family:Lora,Georgia,serif;font-size:22px;font-style:italic;color:var(--green)}
+
+/* notas */
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:24px}
+.card .num{display:inline-block;background:var(--green);color:#fff;border-radius:50%;width:34px;height:34px;line-height:34px;text-align:center;font-weight:600;margin-bottom:10px}
+.card .when{font-size:13px;color:var(--soft);text-transform:uppercase;letter-spacing:.05em}
+.card ul{margin:10px 0;padding-left:20px}
+.card p{color:var(--soft);margin:0}
+
+/* datos */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px;text-align:center}
+.stat b{display:block;font-family:Lora,Georgia,serif;font-size:36px;color:var(--green)}
+.stat span{color:var(--soft)}
+
+/* frasco */
+.alt{background:var(--alt)}
+.bottle{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.bottle .card{padding:0;overflow:hidden}
+.bottle img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.bottle .txt{padding:18px 20px 22px}
+
+/* formatos */
+.sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.size{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px;text-align:center}
+.size img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;margin-bottom:14px}
+.size .price{font-size:22px;font-weight:600;color:var(--green);margin:6px 0 0}
+.size .muted{color:var(--soft);font-size:14px}
+
+/* comprar */
+.buybox{max-width:560px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px}
+.buybox label{display:block;font-weight:600;margin-bottom:6px}
+.buybox select{width:100%;padding:12px;border:1px solid var(--line);border-radius:4px;font:16px "Open Sans",Arial,sans-serif;margin-bottom:16px;background:#fff}
+.buybox .btn{width:100%}
+.notice{margin:14px 0 0;padding:12px;border-radius:4px;background:#fff7e3;border:1px solid #ecd9a6;color:#6b5420;font-size:14px}
+.perks{list-style:none;padding:0;margin:20px 0 0;color:var(--soft);font-size:15px}
+.perks li{padding:4px 0}
+.perks li::before{content:"✔ ";color:var(--green)}
+
+/* contacto y pie */
+.contact{text-align:center}
+footer{background:var(--green);color:#e4ece1;padding:30px 0;font-size:14px;text-align:center}
+footer p{margin:4px 0}
+footer a{color:#fff}
+
+@media(max-width:800px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}
+ .notes,.stats,.bottle,.sizes{grid-template-columns:minmax(0,1fr)}
+ h2{font-size:28px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="brand" href="#inicio">SELVÁTICA</a>
+  <nav aria-label="Menú">
+   <a href="#fragancia">La fragancia</a>
+   <a href="#frasco">El frasco</a>
+   <a href="#formatos">Formatos</a>
+   <a href="#contacto">Contacto</a>
+   <a class="buy" href="#comprar">Comprar</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="wrap">
+  <div>
+   <p class="tag">Eau de parfum</p>
+   <h1>Selvática: la selva, después de la luz</h1>
+   <p>Un perfume verde y amaderado con hoja de higuera, orquídea nocturna y musgo húmedo. Hecho en Chile.</p>
+   <div class="btns">
+    <a class="btn main" href="#comprar">Comprar ahora</a>
+    <a class="btn sec" href="#fragancia">Ver notas</a>
+   </div>
+  </div>
+  <img src="https://impulsestudiocl.github.io/Selvatica/img/hero-noche.webp" alt="Frasco de Selvática, de vidrio verde esmeralda con tapa dorada">
+ </div>
+</section>
+
+<section id="sobre">
+ <div class="wrap">
+  <h2>Sobre la fragancia</h2>
+  <p class="quote">"Hay una hora en que la selva cambia de piel. La luz se retira, el aire se vuelve verde y denso, y cada hoja empieza a perfumar."</p>
+  <p class="sub" style="margin-top:20px">Selvática embotella ese instante.</p>
+ </div>
+</section>
+
+<section class="alt" id="fragancia">
+ <div class="wrap">
+  <h2>Notas olfativas</h2>
+  <p class="sub">Una selva embotellada, en tres etapas.</p>
+  <div class="notes">
+   <div class="card">
+    <span class="num">1</span>
+    <p class="when">Al aplicar</p>
+    <h3>Salida</h3>
+    <ul><li>Hoja de higuera</li><li>Cardamomo verde</li><li>Lima kaffir</li></ul>
+    <p>El primer aliento: verde, chispeante y apenas cítrico.</p>
+   </div>
+   <div class="card">
+    <span class="num">2</span>
+    <p class="when">Tras la primera hora</p>
+    <h3>Corazón</h3>
+    <ul><li>Orquídea nocturna</li><li>Helecho</li><li>Pimienta rosa</li></ul>
+    <p>Una flor que solo abre de noche, envuelta en helecho húmedo.</p>
+   </div>
+   <div class="card">
+    <span class="num">3</span>
+    <p class="when">Hasta diez horas</p>
+    <h3>Fondo</h3>
+    <ul><li>Vetiver</li><li>Musgo húmedo</li><li>Haba tonka</li></ul>
+    <p>Lo que queda en la piel: madera, tierra mojada y un calor dulce.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="estela">
+ <div class="wrap">
+  <h2>La estela</h2>
+  <p class="sub">Verde, profunda y cálida. Una concentración que permanece en la piel desde la mañana hasta la noche.</p>
+  <div class="stats">
+   <div class="stat"><b>20 %</b><span>Concentración</span></div>
+   <div class="stat"><b>8–10 h</b><span>En la piel</span></div>
+   <div class="stat"><b>9</b><span>Notas</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="frasco">
+ <div class="wrap">
+  <h2>El frasco</h2>
+  <p class="sub">Satén verde, cristal esmeralda y oro cepillado. Un frasco pensado para la luz baja.</p>
+  <div class="bottle">
+   <div class="card"><img src="https://impulsestudiocl.github.io/Selvatica/img/frasco-orbita.webp" alt="Frasco de Selvática visto de cerca" loading="lazy"><div class="txt"><h3>El cristal</h3><p>El relieve del vidrio esmeralda atrapa la luz al girar. Un helecho dorado firma el frente del frasco.</p></div></div>
+   <div class="card"><img src="https://impulsestudiocl.github.io/Selvatica/img/frasco-apertura.webp" alt="Frasco de Selvática con la tapa abierta" loading="lazy"><div class="txt"><h3>La apertura</h3><p>La tapa se eleva y deja al descubierto el atomizador y el collar de latón cepillado.</p></div></div>
+   <div class="card"><img src="https://impulsestudiocl.github.io/Selvatica/img/frasco-estela.webp" alt="Bruma del atomizador de Selvática" loading="lazy"><div class="txt"><h3>La esencia</h3><p>El atomizador dispersa una bruma fina. Es el primer instante de la fragancia sobre la piel.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="formatos">
+ <div class="wrap">
+  <h2>Formatos y precios</h2>
+  <p class="sub">Del bolso al tocador: el mismo cristal esmeralda en 30, 50 y 100 ml.</p>
+  <div class="sizes">
+   <div class="size"><img src="https://impulsestudiocl.github.io/Selvatica/img/tamano-1.webp" alt="Selvática 30 ml" loading="lazy"><h3>30 ml</h3><p class="muted">De viaje</p><p class="price">Consultar</p></div>
+   <div class="size"><img src="https://impulsestudiocl.github.io/Selvatica/img/tamano-2.webp" alt="Selvática 50 ml" loading="lazy"><h3>50 ml</h3><p class="muted">Eau de parfum · Vaporizador</p><p class="price">$89.990</p></div>
+   <div class="size"><img src="https://impulsestudiocl.github.io/Selvatica/img/tamano-3.webp" alt="Selvática 100 ml" loading="lazy"><h3>100 ml</h3><p class="muted">Eau de parfum · Vaporizador</p><p class="price">$129.990</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="comprar">
+ <div class="wrap">
+  <h2>Comprar</h2>
+  <form class="buybox" id="buy">
+   <label for="size">Elige tu formato</label>
+   <select id="size" name="size">
+    <option value="50">50 ml — $89.990</option>
+    <option value="100">100 ml — $129.990</option>
+   </select>
+   <button class="btn main" type="submit">Añadir al carrito</button>
+   <p class="notice" id="notice" hidden>Esta es una tienda de demostración: no se realizan compras.</p>
+   <ul class="perks">
+    <li>Envío gratis a todo Chile</li>
+    <li>Muestra de 2 ml incluida</li>
+    <li>Cambios en 30 días</li>
+   </ul>
+  </form>
+ </div>
+</section>
+
+<section class="contact" id="contacto">
+ <div class="wrap">
+  <h2>Contacto</h2>
+  <p>Para consultas y pedidos por volumen escríbenos a<br><a href="mailto:hola@selvatica.cl">hola@selvatica.cl</a></p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p><b>SELVÁTICA</b> · Eau de parfum · Hecho en Chile</p>
+  <p>© 2026 Selvática. Sitio de demostración.</p>
+ </div>
+</footer>
+
+<script>
+document.getElementById('buy').addEventListener('submit',function(e){e.preventDefault();document.getElementById('notice').hidden=false});
+</script>
+</body>
+</html>
